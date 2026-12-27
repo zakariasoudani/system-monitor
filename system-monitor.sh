@@ -31,7 +31,7 @@ system_information(){
 collect_processes(){
 	local user
 	user=$(whoami)
-    if [[ "$1" == "$user" ]]; then
+    if [[ "$1" == "user" ]]; then
         ps -u "$user"
     elif [[ "$1" == "all" ]]; then
         ps -ef
